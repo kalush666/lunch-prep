@@ -18,6 +18,9 @@
    COLOUR and TYPE: iOS dark (black, #1c1c1e surfaces); accent takes the dish's colour on recipe/cook screens; SF system font scaled by iOS text size.
    LAYOUT: large title, Tonight card, list content, bottom tab bar, sheets, full-screen cooking mode. */
 html{font-size:106.25%;font:-apple-system-body}
+/* iOS home-screen apps: without this the fixed tab bar floats above the bottom on short pages */
+html{min-height:calc(100% + env(safe-area-inset-top))}
+body{min-height:100%}
 :root{color-scheme:dark;--bg:#000;--s1:#1c1c1e;--s2:#2c2c2e;--s3:#3a3a3c;--ink:#fff;--mut:#98989f;--acc:#ff6b3d;--ok:#30d158;--sep:rgba(84,84,88,.6)}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;font-size:1rem;line-height:1.45;overflow-x:clip}
